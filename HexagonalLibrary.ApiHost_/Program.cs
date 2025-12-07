@@ -1,3 +1,4 @@
+using HexagonalLibrary.Application.DependencyResolvers;
 using HexagonalLibrary.Persistence.DependencyResolvers;
 using HexagonalLibrary.WebApi.Controllers;
 
@@ -17,6 +18,7 @@ namespace HexagonalLibrary.ApiHost_
             builder.Services.AddSwaggerGen();
 
             builder.Services.AddPersistenceServices(builder.Configuration);
+            builder.Services.AddApplicationServices();
 
             builder.Services.AddControllers()
             .AddApplicationPart(typeof(AuthorController).Assembly);
