@@ -7,8 +7,7 @@ namespace HexagonalLibrary.Domain.SecondaryPorts
     {
         Task<List<T>> GetAllAsync();
         Task<T> GetByIdAsync(int id);
-        IQueryable<T> Where(Expression<Func<T, bool>> exp);
-        Task<bool> AnyAsync(Expression<Func<T, bool>> exp);
+        
 
         Task CreateAsync(T entity);
         void Update(T entity);
